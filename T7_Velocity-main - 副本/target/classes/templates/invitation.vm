@@ -1,0 +1,38 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Party Invitation</title>
+    <style>
+        body {font-family: Arial, sans-serif; margin: 40px;}
+        .addr  {margin-bottom: 20px;}
+        .title {font-weight: bold;}
+    </style>
+</head>
+<body>
+
+<div class="addr">
+    <div class="title">To</div>
+    $person.name<br>
+    $address.street<br>
+    $address.city
+</div>
+
+<p>
+    <!-- 挑战2：根据性别给称呼 -->
+    #set($salute = "")
+    #if($gender.toString() == "MALE")
+        #set($salute = "Mr.")
+    #elseif($gender.toString() == "FEMALE")
+        #set($salute = "Ms.")
+    #end
+    Dear $salute $person.lastName,
+</p>
+
+<p>
+    I would like to invite you to a party this <strong>Saturday, 8PM</strong> at my place.
+</p>
+
+<p>Cheers,<br>me</p>
+
+</body>
+</html>

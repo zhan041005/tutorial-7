@@ -1,0 +1,112 @@
+To
+MacDonald
+Main Street
+$address.city
+
+Dear Tim,
+
+I would like to invite you to a party this Saturday, 8PM at my place.
+
+Cheers,
+me
+
+---
+
+To
+Smith
+Cuba Street
+$address.city
+
+Dear Tom,
+
+I would like to invite you to a party this Saturday, 8PM at my place.
+
+Cheers,
+me
+
+---
+
+To
+Turner
+Worchester Street
+$address.city
+
+Dear Amy,
+
+I would like to invite you to a party this Saturday, 8PM at my place.
+
+Cheers,
+me
+
+---
+
+To
+O'Brian
+Manchester Street
+$address.city
+
+Dear Anne,
+
+I would like to invite you to a party this Saturday, 8PM at my place.
+
+Cheers,
+me
+
+---
+
+To
+Miller
+Salisbury Street
+$address.city
+
+Dear Fred,
+
+I would like to invite you to a party this Saturday, 8PM at my place.
+
+Cheers,
+me
+
+---
+
+To
+Meyer
+Main Street
+$address.city
+
+Dear Max,
+
+I would like to invite you to a party this Saturday, 8PM at my place.
+
+Cheers,
+me
+
+---
+
+To
+Mueller
+Cook Street
+$address.city
+
+Dear Walter,
+
+I would like to invite you to a party this Saturday, 8PM at my place.
+
+Cheers,
+me
+
+---
+
+To
+Wang
+Albert Street
+$address.city
+
+Dear Kate,
+
+I would like to invite you to a party this Saturday, 8PM at my place.
+
+Cheers,
+me
+
+---
+
